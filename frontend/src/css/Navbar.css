@@ -1,0 +1,232 @@
+.navbar{
+  height:70px;
+  background:#111;
+  color:white;
+
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+
+  padding:0 20px;
+
+  position:sticky;
+  top:0;
+  z-index:1000;
+
+  border-bottom:1px solid #222;
+}
+
+.logo{
+  cursor:pointer;
+  color:#e50914;
+  font-size:24px;
+  font-weight:700;
+}
+
+.logout-btn{
+  background:#e50914;
+  color:white;
+  border:none;
+
+  padding:10px 18px;
+  border-radius:8px;
+
+  cursor:pointer;
+  transition:.3s;
+}
+
+.logout-btn:hover{
+  opacity:.9;
+}
+
+.menu-btn{
+  background:none;
+  border:none;
+
+  color:white;
+  font-size:32px;
+
+  cursor:pointer;
+}
+
+/* Overlay */
+
+.overlay{
+  position:fixed;
+  top:0;
+  left:0;
+
+  width:100%;
+  height:100%;
+
+  background:rgba(0,0,0,.5);
+  z-index:1001;
+}
+
+/* Sidebar - LEFT SIDE */
+
+.sidebar{
+  position:fixed;
+  top:0;
+  left:-320px;
+
+  width:300px;
+  height:100vh;
+
+  background:#181818;
+
+  z-index:1002;
+
+  transition:.3s;
+
+  overflow-y:auto;
+
+  box-shadow:5px 0 25px rgba(0,0,0,.5);
+}
+
+.sidebar.open{
+  left:0;
+}
+
+.sidebar-header{
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+
+  padding:20px;
+
+  border-bottom:1px solid #333;
+}
+
+.sidebar-header h3{
+  margin:0;
+}
+
+.sidebar-header button{
+  background:none;
+  border:none;
+  color:white;
+  font-size:24px;
+  cursor:pointer;
+}
+
+.sidebar a,
+.menu-item{
+  display:block;
+
+  padding:15px 20px;
+
+  color:white;
+  text-decoration:none;
+
+  cursor:pointer;
+
+  transition:.3s;
+}
+
+.sidebar a:hover,
+.menu-item:hover{
+  background:#252525;
+  padding-left:28px;
+}
+
+.submenu{
+  background:#222;
+}
+
+.submenu a{
+  padding-left:40px;
+}
+
+.submenu a:hover{
+  padding-left:50px;
+}
+
+.theme-btn{
+  width:100%;
+
+  padding:15px;
+
+  border:none;
+
+  background:#222;
+  color:white;
+
+  text-align:left;
+
+  cursor:pointer;
+
+  transition:.3s;
+}
+
+.theme-btn:hover{
+  background:#333;
+}
+
+.logout-menu{
+  color:#ff5c5c;
+}
+
+/* DARK THEME */
+
+.dark-theme{
+  background:#111;
+  color:white;
+}
+
+/* LIGHT THEME */
+
+.light-theme{
+  background:#f4f4f4;
+  color:#111;
+}
+
+.light-theme .navbar{
+  background:white;
+  color:black;
+  border-bottom:1px solid #ddd;
+}
+
+.light-theme .logo{
+  color:#e50914;
+}
+
+.light-theme .sidebar{
+  background:white;
+}
+
+.light-theme .sidebar a,
+.light-theme .menu-item{
+  color:black;
+}
+
+.light-theme .submenu{
+  background:#f2f2f2;
+}
+
+.light-theme .theme-btn{
+  background:#f2f2f2;
+  color:black;
+}
+
+.light-theme .theme-btn:hover{
+  background:#e7e7e7;
+}
+
+/* Mobile */
+
+@media(max-width:768px){
+
+  .logo{
+    font-size:18px;
+  }
+
+  .logout-btn{
+    padding:8px 12px;
+    font-size:12px;
+  }
+
+  .sidebar{
+    width:280px;
+  }
+}

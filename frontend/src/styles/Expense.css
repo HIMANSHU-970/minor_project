@@ -1,0 +1,302 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Poppins',sans-serif;
+}
+
+body{
+background:#f1f5f9;
+overflow:hidden;
+}
+
+.main-content{
+flex:1;
+padding:30px;
+overflow-y:auto;
+}
+
+.expense-dashboard{
+display:flex;
+height:100vh;
+overflow:hidden;
+}
+
+.sidebar{
+width:260px;
+background:linear-gradient(
+180deg,
+#0f172a,
+#1e293b
+);
+color:white;
+padding:25px;
+display:flex;
+flex-direction:column;
+justify-content:space-between;
+box-shadow:5px 0 20px rgba(0,0,0,.1);
+}
+
+.logo{
+font-size:30px;
+font-weight:700;
+margin-bottom:30px;
+}
+
+.sidebar ul{
+list-style:none;
+}
+
+.sidebar li{
+padding:15px;
+border-radius:12px;
+margin-bottom:10px;
+cursor:pointer;
+transition:.3s;
+}
+
+.sidebar li:hover,
+.sidebar .active{
+background:#facc15;
+color:black;
+}
+
+.profile-box{
+display:flex;
+align-items:center;
+gap:12px;
+}
+
+.avatar{
+width:50px;
+height:50px;
+border-radius:50%;
+background:#facc15;
+display:flex;
+align-items:center;
+justify-content:center;
+font-weight:bold;
+color:black;
+}
+
+.main-content{
+flex:1;
+padding:25px;
+overflow-y:auto;
+}
+
+
+/* Header */
+
+h1{
+font-size:40px;
+margin-bottom:15px;
+}
+
+/* Stats */
+
+.stats{
+display:grid;
+grid-template-columns:repeat(4,1fr);
+gap:20px;
+margin:20px 0;
+}
+
+.card{
+padding:25px;
+border-radius:20px;
+color:white;
+text-align:center;
+box-shadow:0 12px 30px rgba(0,0,0,.12);
+transition:.3s;
+}
+
+.card:hover{
+transform:translateY(-8px);
+}
+
+.income{
+background:#22c55e;
+}
+
+.expense{
+background:#ef4444;
+}
+
+.balance{
+background:#3b82f6;
+}
+
+.card:last-child{
+background:#8b5cf6;
+}
+
+/* Form */
+
+.form{
+display:grid;
+grid-template-columns:2fr 1fr 1fr 1fr auto;
+gap:10px;
+margin-bottom:20px;
+}
+
+.form input,
+.form select{
+padding:14px;
+border:none;
+border-radius:12px;
+background:white;
+box-shadow:0 5px 15px rgba(0,0,0,.08);
+}
+
+.form button{
+border:none;
+border-radius:12px;
+padding:14px;
+background:#111827;
+color:white;
+cursor:pointer;
+}
+
+/* Search */
+
+.search{
+width:100%;
+padding:14px;
+border:none;
+border-radius:12px;
+margin-bottom:15px;
+background:white;
+box-shadow:0 5px 15px rgba(0,0,0,.08);
+}
+
+/* Buttons */
+
+.actions{
+display:flex;
+gap:10px;
+margin-bottom:20px;
+}
+
+.actions button{
+padding:12px 20px;
+border:none;
+border-radius:12px;
+background:#111827;
+color:white;
+cursor:pointer;
+}
+
+/* Summary */
+
+.summary-grid{
+display:grid;
+grid-template-columns:repeat(2,1fr);
+gap:15px;
+margin-bottom:20px;
+}
+
+.summary-card{
+background:white;
+padding:20px;
+border-radius:15px;
+box-shadow:0 5px 15px rgba(0,0,0,.08);
+}
+
+/* Chart */
+
+.chart-box{
+background:white;
+padding:25px;
+border-radius:25px;
+margin:20px 0;
+box-shadow:0 10px 30px rgba(0,0,0,.08);
+}
+
+/* Categories */
+
+.category-grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(180px,1fr));
+gap:15px;
+margin-top:15px;
+}
+
+.category-card{
+background:linear-gradient(
+135deg,
+#667eea,
+#764ba2
+);
+color:white;
+padding:20px;
+border-radius:18px;
+text-align:center;
+transition:.3s;
+cursor:pointer;
+}
+
+.category-card:hover{
+transform:translateY(-5px);
+box-shadow:0 10px 25px rgba(102,126,234,.4);
+}
+
+/* Budget */
+
+.budget-box{
+height:18px;
+background:#ddd;
+border-radius:50px;
+overflow:hidden;
+margin-top:10px;
+}
+
+.budget-fill{
+height:100%;
+background:linear-gradient(90deg,#22c55e,#ef4444);
+}
+
+.budget-alert{
+background:#fee2e2;
+color:red;
+padding:12px;
+border-radius:10px;
+margin-top:10px;
+}
+
+/* Transactions */
+
+.transaction{
+background:white;
+padding:20px;
+border-radius:18px;
+margin-bottom:15px;
+display:flex;
+justify-content:space-between;
+align-items:center;
+box-shadow:0 10px 25px rgba(0,0,0,.08);
+transition:.3s;
+}
+
+.transaction:hover{
+transform:translateY(-3px);
+}
+.transaction button{
+border:none;
+padding:8px 14px;
+border-radius:8px;
+cursor:pointer;
+margin-left:8px;
+}
+
+.transaction button:first-of-type{
+background:#2563eb;
+color:white;
+}
+
+.transaction button:last-of-type{
+background:#dc2626;
+color:white;
+}
